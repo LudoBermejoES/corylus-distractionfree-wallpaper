@@ -18,6 +18,8 @@ FFMPEG_CMD = [
     "-cpu-used", "4",
     "-row-mt", "1",
     "-an",
+    # Phones store where and when they recorded, and this repository is public.
+    "-map_metadata", "-1",
     "{dest}",
 ]
 
